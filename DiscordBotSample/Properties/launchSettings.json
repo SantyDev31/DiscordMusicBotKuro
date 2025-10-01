@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "DiscordBotSample": {
+      "commandName": "Project",
+      "hotReloadEnabled": true
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}

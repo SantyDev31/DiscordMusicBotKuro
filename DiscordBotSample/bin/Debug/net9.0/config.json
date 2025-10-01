@@ -1,0 +1,30 @@
+{
+  "BotSettings": {
+    "Token": "",
+    "Prefix": {
+      "759206701588545537": "!"
+    },
+    "ChannelSettings": {
+      "759206701588545537": {
+        "NonAvaibleChannels": false,
+        "AvaibleChannels": [
+          "test-del-bot",
+          "test-del-bot2",
+          "bot"
+        ],
+        "MusicChannels": [
+          "test-de-musica",
+          "bot"
+        ]
+      }
+    }
+  },
+  "Logging": {
+    "IncludeScopes": false,
+    "LogLevel": {
+      "Default": "Debug",
+      "System": "Information",
+      "Microsoft": "Information"
+    }
+  }
+}
